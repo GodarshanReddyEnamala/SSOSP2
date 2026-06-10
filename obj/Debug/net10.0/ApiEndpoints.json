@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "SsoApi2.Controllers.SessionController",
+    "Method": "Validate",
+    "RelativePath": "api/Session/Validate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
